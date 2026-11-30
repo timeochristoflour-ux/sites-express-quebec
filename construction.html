@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Toitures Bélanger — Couvreur à Québec et Lévis (site d'exemple)</title>
+<meta name="description" content="Site d'exemple : entreprise fictive de toiture à Québec.">
+<style>
+:root{--ink:#1b1f24;--acc:#d9531e;--dark:#20262e;--mute:#5d6570;--bg:#f6f4f1}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);line-height:1.6}
+.demo{background:#fff3c4;color:#5a4500;text-align:center;font-size:13px;padding:6px}
+.demo a{color:#5a4500}
+nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid #eee}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-weight:900;font-size:20px;letter-spacing:-.3px}.logo span{color:var(--acc)}
+nav a{color:var(--ink);text-decoration:none;margin-left:22px;font-weight:600;font-size:15px}
+.btn{display:inline-block;background:var(--acc);color:#fff!important;padding:13px 24px;border-radius:8px;font-weight:800;text-decoration:none}
+.btn.o{background:transparent;border:2px solid #fff}
+.w{max-width:1120px;margin:0 auto;padding:0 22px}
+.hero{background:linear-gradient(90deg,rgba(20,24,30,.92),rgba(20,24,30,.55)),repeating-linear-gradient(135deg,#3a4350 0 22px,#333b47 22px 44px);color:#fff;padding:110px 0 120px}
+.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.05;margin:0 0 18px;max-width:720px;letter-spacing:-1px}
+.hero p{font-size:20px;max-width:600px;color:#d8dde4;margin:0 0 30px}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap}
+.badges{display:flex;gap:30px;flex-wrap:wrap;margin-top:46px;color:#c9d0d9;font-size:15px}.badges b{color:#fff;font-size:26px;display:block}
+section{padding:80px 0}h2{font-size:34px;margin:0 0 10px;letter-spacing:-.5px}.sub{color:var(--mute);margin:0 0 40px;font-size:18px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;border:1px solid #e7e3dd;border-radius:12px;padding:28px}
+.card .ic{width:48px;height:48px;border-radius:10px;background:#fbe6dc;color:var(--acc);display:grid;place-items:center;font-size:24px;margin-bottom:14px}
+.card h3{margin:0 0 8px;font-size:20px}.card p{margin:0;color:var(--mute)}
+.alt{background:var(--bg)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s}
+.steps div{counter-increment:s}.steps div::before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--dark);color:#fff;font-weight:800;margin-bottom:12px}
+.steps h3{margin:0 0 6px;font-size:18px}.steps p{margin:0;color:var(--mute)}
+.quote{font-size:20px;font-style:italic;max-width:760px}.who{color:var(--mute);margin-top:10px;font-style:normal;font-size:15px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+form{background:#fff;border:1px solid #e7e3dd;border-radius:12px;padding:28px}
+label{display:block;font-weight:600;margin:12px 0 6px;font-size:15px}
+input,textarea,select{width:100%;padding:12px;border:1px solid #cfc9c0;border-radius:8px;font:inherit}
+textarea{min-height:110px}
+footer{background:var(--dark);color:#aeb6c0;padding:34px 0;font-size:14px}
+@media(max-width:820px){.grid,.steps,.contact{grid-template-columns:1fr}nav .links{display:none}.hero{padding:80px 0}}
+</style>
+</head>
+<body>
+<div class="demo">Site d'exemple : entreprise fictive. Vous voulez un site comme celui-ci ? <a href="index.html">Voir l'offre à 199 $</a></div>
+<nav><div class="w"><div class="logo">Toitures <span>Bélanger</span></div>
+<div class="links"><a href="#services">Services</a><a href="#approche">Approche</a><a href="#avis">Avis</a><a class="btn" href="#contact">Soumission gratuite</a></div></div></nav>
+<header class="hero"><div class="w">
+<h1>Votre toiture refaite à neuf, sans mauvaise surprise.</h1>
+<p>Couvreur certifié à Québec, Lévis et environs. Bardeaux, toits plats et réparations d'urgence. Soumission gratuite en 48 h.</p>
+<div class="cta"><a class="btn" href="#contact">Demander une soumission</a><a class="btn o" href="tel:4185550123">418 555-0123</a></div>
+<div class="badges"><div><b>18 ans</b>d'expérience</div><div><b>1 200+</b>toitures</div><div><b>Garantie 10 ans</b>main-d'œuvre</div><div><b>Licence RBQ</b>en règle</div></div>
+</div></header>
+<section id="services"><div class="w">
+<h2>Nos services</h2><p class="sub">Résidentiel et petit commercial, de la réparation au remplacement complet.</p>
+<div class="grid">
+<div class="card"><div class="ic">🏠</div><h3>Toits en bardeaux</h3><p>Remplacement complet avec bardeaux architecturaux, membrane et ventilation.</p></div>
+<div class="card"><div class="ic">🧱</div><h3>Toits plats</h3><p>Membrane élastomère et TPO, idéale pour les duplex et triplex de Québec.</p></div>
+<div class="card"><div class="ic">⚡</div><h3>Réparations d'urgence</h3><p>Fuite, bardeaux arrachés après une tempête : intervention en 24 h.</p></div>
+<div class="card"><div class="ic">❄️</div><h3>Déneigement de toiture</h3><p>Retrait de la neige et de la glace pour éviter les infiltrations l'hiver.</p></div>
+<div class="card"><div class="ic">🌬️</div><h3>Ventilation et isolation</h3><p>Moins de condensation, moins de barrages de glace, factures d'Hydro plus basses.</p></div>
+<div class="card"><div class="ic">🔍</div><h3>Inspection</h3><p>Rapport photo complet avant l'achat d'une maison ou après un hiver difficile.</p></div>
+</div></div></section>
+<section class="alt" id="approche"><div class="w">
+<h2>Comment ça se passe</h2><p class="sub">Un processus simple, clair, et un seul interlocuteur du début à la fin.</p>
+<div class="steps">
+<div><h3>Visite gratuite</h3><p>Nous inspectons votre toit et prenons des photos.</p></div>
+<div><h3>Soumission claire</h3><p>Un prix détaillé, sans frais cachés, en 48 h.</p></div>
+<div><h3>Travaux propres</h3><p>Terrain protégé, débris ramassés chaque soir.</p></div>
+<div><h3>Garantie écrite</h3><p>10 ans sur la main-d'œuvre, en plus de la garantie du fabricant.</p></div>
+</div></div></section>
+<section id="avis"><div class="w">
+<h2>Ce que disent nos clients</h2>
+<p class="quote">« Équipe ponctuelle et très propre. Le prix de la soumission a été respecté au dollar près. »<span class="who"><br>— Avis d'exemple, Charlesbourg</span></p>
+</div></section>
+<section class="alt" id="contact"><div class="w contact">
+<div><h2>Soumission gratuite</h2><p class="sub">Décrivez votre projet et nous vous rappelons dans un délai d'un jour ouvrable.</p>
+<p><b>Téléphone :</b> 418 555-0123<br><b>Courriel :</b> info@exemple.ca<br><b>Secteur :</b> Québec, Lévis, Beauport, Charlesbourg, Sainte-Foy</p>
+<p><b>Heures :</b> lundi au vendredi, 7 h à 17 h</p></div>
+<form onsubmit="event.preventDefault();this.innerHTML='<h3>Merci !</h3><p>Dans un vrai site, votre demande serait envoyée par courriel à l\'entreprise.</p>'">
+<label>Nom</label><input required><label>Téléphone</label><input required>
+<label>Type de travaux</label><select><option>Remplacement de toiture</option><option>Réparation</option><option>Toit plat</option><option>Inspection</option></select>
+<label>Détails</label><textarea placeholder="Type de maison, âge du toit, problème constaté…"></textarea>
+<p><button class="btn" style="border:0;cursor:pointer">Envoyer la demande</button></p></form>
+</div></section>
+<footer><div class="w">© 2026 Toitures Bélanger (entreprise fictive) · Site d'exemple réalisé par Sites Express Québec</div></footer>
+</body></html>
